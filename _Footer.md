@@ -1,1 +1,0 @@
-![](digipensıon1.webp)
