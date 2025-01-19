@@ -25,4 +25,4 @@ Transform Today into the Future with BNB PENSION
 
 ⏳ Don't Waste Time: Take the first step towards financial freedom and join BNB PENSION. Build your future with Binance PENSION and look to tomorrow with confidence.
 
-Start earning your future today – with BNB PENSION![](https://dijital-emeklilik.com.tr/bnbafis.png)
+Transform Today's Work into Tomorrow's Comfort – with BNB PENSION![](https://dijital-emeklilik.com.tr/bnbafis.png)
