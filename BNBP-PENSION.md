@@ -1,6 +1,6 @@
 Welcome to the BNB PENSION Wiki!
 BNB PENSION: Invest in Your Future Today
-As the financial world is constantly changing, retirement plans are also modernizing. BNB PENSION secures your future by offering an innovative retirement plan designed with the power of Binance Coin. This system aims to contribute to your financial stability by making regular BNB purchases every month for 30 months.
+As the financial world is constantly changing, retirement plans are also modernizing. BNB PENSION secures your future by offering an innovative retirement plan designed with the power of BNB Coin. This system aims to contribute to your financial stability by making regular BNBP purchases every month for 30 months.
 
 Advantages of BNB PENSION
 💡 Easy and Reliable: BNB PENSION is a user-friendly platform that everyone can use comfortably.
@@ -23,6 +23,6 @@ BNB has a strong potential thanks to its limited supply and expanding adoption. 
 Transform Today into the Future with BNB PENSION
 🌟 Take Action for Your Own Future: Starting today, you can invest not only for yourself, but also for the future of your loved ones.
 
-⏳ Don't Waste Time: Take the first step towards financial freedom and join BNB PENSION. Build your future with Binance Coin and look to tomorrow with confidence.
+⏳ Don't Waste Time: Take the first step towards financial freedom and join BNB PENSION. Build your future with Binance PENSION and look to tomorrow with confidence.
 
-Start earning your future today – with BNB PENSION!![](https://dijital-emeklilik.com.tr/bnbafis.png)
+Start earning your future today – with BNB PENSION![](https://dijital-emeklilik.com.tr/bnbafis.png)
