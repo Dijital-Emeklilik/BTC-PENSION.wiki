@@ -1,4 +1,5 @@
-![](https://dijital-emeklilik.com.tr/1bnb.PNG)[BNB PENSION](https://dijital-emeklilik.com.tr/1bnb.PNG)[BNB PENSION](https://dijital-emeklilik.com.tr/bnbaf%C4%B1s2.PNG)Welcome to the BNB PENSION Wiki!
+![](https://dijital-emeklilik.com.tr/1bnb.PNG)[BNB PENSION]
+Welcome to the BNB PENSION Wiki!
 BNB PENSION: Invest in Your Future Today
 As the financial world is constantly changing, retirement plans are also modernizing. BNB PENSION secures your future by offering an innovative retirement plan designed with the power of BNB Coin. This system aims to contribute to your financial stability by making regular BNBP purchases every month for 30 months.
 
