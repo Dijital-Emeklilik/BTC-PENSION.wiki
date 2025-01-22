@@ -21,12 +21,3 @@ Who Can Participate?
 
 Matemask retirement plan is suitable for anyone who is aiming for financial independence. It is especially ideal for blockchain and crypto-friendly individuals.
 
-Frequently Asked Questions
-
-What is Matemask Retirement?
-It is a blockchain-based platform that you can use to manage digital retirement funds.
-
-How do I change my contributions?
-You can easily edit your contributions via the mobile application or website.
-
-**G- Is it secure? Yes, Matemask Wallet is protected by blockchain and encryption technologies.![MATEMASK PENSION](https://dijital-emeklilik.com.tr/mmp%20(2).png)
