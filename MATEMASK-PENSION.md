@@ -20,4 +20,38 @@ Plan Your Future: Achieve financial freedom in your retirement with your savings
 Who Can Participate?
 
 Matemask retirement plan is suitable for anyone who is aiming for financial independence. It is especially ideal for blockchain and crypto-friendly individuals.
+Welcome to the Matemask Pension wiki!
+
+Matemask Pension: Invest in Your Future Today
+
+As the world changes, financial freedom and retirement plans also change. Matemask Pension takes you into the future by offering an innovative retirement plan powered by the power of Bitcoin. With this system, you can unlock financial security for your retirement by regularly purchasing MMP every 30 days for 30 months.
+
+Why Matemask Pension?
+
+Reliable and Easy: Matemask Pension offers an easy-to-use platform designed for investors of all levels.
+
+Financial Freedom: It offers an inflation-resistant savings tool as an alternative to traditional retirement plans.
+
+Flexible and In Your Hand: The investment amount and plan are completely tailored to your needs and goals.
+
+Green Candles for 30 Months: Regular MMP purchases for 30 months aim to provide a stable increase in the value of your savings in the long term. The metaphor of "green candles" represents the upward movement of the market, and with this strategy, you can enjoy seeing growth in your financial statements every month.
+
+Thanks to Matemask Pension, you will feel more confident and optimistic about the future throughout your investment process.
+
+How Does Matemask Pension Work?
+
+Matemask Pension offers you a step-by-step investment strategy:
+
+30-Month Investment Plan: Buy MMP in the amount you specify every 30 days. Get the advantage of investing without being affected by price fluctuations thanks to regular purchases.
+
+Liquidity Management in Every Purchase: When a Bitcoin purchase is made, 99% of the purchased assets are locked and evaluated with a long-term storage strategy. In this way, long-term value increase is targeted regardless of market fluctuations.
+
+MMP has a high potential for long-term value increase thanks to its limited supply and increasing adoption. You can take maximum advantage of this potential with Matemask Pension.
+
+Transform Today's Work into Tomorrow's Comfort with Matemask Pension
+
+Take action today to build your future. By joining Matemask Pension, you will invest not only for yourself, but also for the future of your loved ones by saving Bitcoin every 30 days for 30 months.
+
+With Matemask Pension.
+
 
